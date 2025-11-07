@@ -27,5 +27,6 @@ jobs:
         run: |
           pytest
 
-      - name: Simulate deployment
-        run: echo "🚀 Deployment successful!"
+      - name: Run deployment shell script
+        run: |
+          bash deploy.sh
